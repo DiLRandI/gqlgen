@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@apollo/gateway": "^0.42.0",
+    "@apollo/gateway": "^2.14.1",
     "apollo-server": "^3.3.0",
     "graphql": "^15.6.1"
   },
