@@ -10,9 +10,9 @@ require (
 	github.com/mitchellh/mapstructure v1.3.1
 	github.com/opentracing/opentracing-go v1.2.0
 	github.com/rs/cors v1.8.0
-	github.com/stretchr/testify v1.7.1
+	github.com/stretchr/testify v1.9.0
 	github.com/vektah/dataloaden v0.3.0
-	github.com/vektah/gqlparser/v2 v2.4.4
+	github.com/vektah/gqlparser/v2 v2.5.15
 	sourcegraph.com/sourcegraph/appdash v0.0.0-20210831040556-ec77a7fbcadc
 )
 
